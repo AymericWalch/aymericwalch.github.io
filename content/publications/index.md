@@ -13,7 +13,8 @@ You can find the manuscript of my thesis [here](https://theses.hal.science/tel-0
 
 ### 2026 
 
-> Tasson C, Walch A, **Absolute convergence and Taylor expansion in web based models of Linear Logic**, [preprint](https://arxiv.org/abs/2603.25215)
+> Christine Tasson and Aymeric Walch. **Absolute Convergence and Taylor Expansion in Web Based Models of Linear Logic**. In 11th International Conference on Formal Structures for Computation and Deduction (FSCD 2026). Leibniz International Proceedings in Informatics (LIPIcs), Volume 378, pp. 29:1-29:23, Schloss Dagstuhl – Leibniz-Zentrum für Informatik (2026) https://doi.org/10.4230/LIPIcs.FSCD.2026.29
+
 
 ### 2025 
 
