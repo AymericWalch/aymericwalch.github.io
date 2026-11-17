@@ -114,19 +114,3 @@ I would like to revisit the Taylor bundle functor in the setting of tangent cate
 ---
 
 
-## 3. Solving ODEs lazily with Taylor expansion
-
-I hoped in a project started by [Xavier Thirioux](https://pagespro.isae-supaero.fr/xavier-thirioux/). The goal of this project is to compute approximations of solutions of ODEs using Taylor polynomials. The key feature of this approach is its **laziness**: the computation of the approximation will build up the Taylor polynomial coefficient by coefficient, meaning that this computation can be interrupted at any time to yield a usable solution.
-
-This lazy paradigm is particularly well suited for embedded systems in which solutions have to be computed in real time 
-(to predict the trajectory of a plane for instance), and in which the available computational resources are limited. 
-
-There is a caveat though: Taylor expansion are great local approximations, but tends to diverge very sharply from the real solution after some time.
-To make sure that the solver does not yield a broken value, Xavier devised a method to compute formal bounds on the error of the approximation based
-on fixed point iteration. 
-
----
-
-I am currently working on this project with Xavier Thirioux and Christine Tasson, stay tuned for further development.
-
----
